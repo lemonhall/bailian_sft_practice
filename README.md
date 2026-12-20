@@ -238,3 +238,7 @@ generator.generate_dataset(target_count=200, output_file="custom_name.jsonl")
 ```
 
 生成的数据可以直接用于大模型的微调训练。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
